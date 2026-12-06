@@ -50,19 +50,21 @@ Portuguese uses digraphs--ie two letter pairs--to create some sounds that are di
 
 | Grapheme | Pronounciation | Portuguese Example    | English Example        |
 |:--------:|:--------------:|:---------------------:|:----------------------:|
-| ch       | /ʃ/            | **a**lto              | f**a**ther             |
+| ch       | /ʃ/            | **ch**ave             | **sh**oe               |
 | cc       | /k/, /tʃ/, /ks/| **a**lto              | f**a**ther             |
-| gu       | /gu/, /g/      | **a**lto              | f**a**ther             |
-| lh       | /ʎ/            | **a**lto              | f**a**ther             |
+| gu       | /gu/, /g/      | pa**gu**e             | **gu**itar             |
+| lh       | /ʎ/            | fi**lh**o             | mi**lli**on            |
 | nh       | /ɲ/            | **a**lto              | f**a**ther             |
-| qu       | /ku/, /k/      | **a**lto              | f**a**ther             |
+| qu       | /ku/, /k/      | **qu**erer            | **qu**eso              |
 | rr       | /ʁ/            | **a**lto              | f**a**ther             |
-| sc       | /s/, /sk/      | **a**lto              | f**a**ther             |
-| sç       | /s/            | **a**lto              | f**a**ther             |
-| ss       | /s/            | **a**lto              | f**a**ther             |
-| xc       | /s/, /sk/      | **a**lto              | f**a**ther             |
+| sc       | /s/, /sk/      | pi**sc**ina           | f**a**ther             |
+| sç       | /s/            | cre**sç**a            | f**a**ther             |
+| ss       | /s/            | o**ss**o              | profe**ss**or          |
+| xc       | /s/, /sk/      | e**xc**esso           | f**a**ther             |
 | xs       | /s/            | **a**lto              | f**a**ther             |
 | zz       | /ts/           | **a**lto              | f**a**ther             |
+
+Note: gu and qu only count as digraphs when the 'u' is silent before an 'e' or an 'i'
 
 ### Diacritical Marks
 
@@ -70,6 +72,6 @@ Portuguese uses 5 diacritical marks to modify letters. The '¸' cedilla (cedilha
 
 - Acute mark ´: Indicates stress and quality of the vowel, with acute marks generally being for low vowels (open). They can also be used to disguish homographs.
 - Circumflex ˆ: Indicates stress and quality of the vowel, with circumflex marks generally being for high vowels (or closed). They can also be used to disguish homographs.
-- Grave `: Used in contractions of two consecutive vowels (ie crasis)...
+- Grave `: Used in contractions of two consecutive vowels (ie crasis)...basically used to show in writing that two vowel sounds have merged. This only occurs on the letter 'a' in modern Portuguese; if you come across it used on any other vowels, it is likely archaic.
 - Tilde ˜: Marks nasal vowels before glides...
 - Cedilla ¸: In Portuguese (cedilha), this is only used on the letter 'c' to become 'Ç' or 'ç' as a means to indicate the soft /s/ sound is to be used in pronounciation. In Portuguese, the pronunciation of 'c' follows the rule of /k/ when followed by an 'a' 'o' or 'u,' while it is /s/ if followed by a 'i' or 'e.' A common pattern in romance languages, so here this mark allows us to get a soft /s/ sound for words where an 'a' 'o,' or 'u' follow a 'c.'
