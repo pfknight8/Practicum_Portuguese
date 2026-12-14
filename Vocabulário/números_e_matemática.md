@@ -95,3 +95,54 @@ In Portuguese, percentage = porcentagem (Brazil) or percentagem (Portugal). Both
 When reading a number, one says the number normally and adds 'por cento' after it. Very much like English here, so should be easy enough to get used to. For example, 'ten percent' is 'dez por cento,' and 'one hundred percent' is 'cem por cento.'
 
 In the case of por cento, it will actually always be the masculine form of the number, as the 'por cento' is masculine. View it as the number modifying the percent, and the percent is 'of' the noun it's describing. For example, 'vinte e cinco por cento das pessoas concordam' is 'twenty-five percent of people agree,' or 'dois por cento de gordura láctea' is 'two percent (of) milk fat.'
+
+## Fractions and Decimals
+
+Fraction = Fração
+
+Denominator = denominador
+Numerator = numerador
+
+All denominators will take plural agreement with the numerator (i.e. those > 1). This is usually done by adding an 's' at the end.
+
+1-20 denominators can use special/ordinal forms. These also will match gender, simply swap the 'o' for an 'a.' For example:
+- meio = half
+- terço = third
+- quarto = quarter
+- quinto = fifth
+- sexto = sixth
+- sétimo = seventh
+- oitavo = eight
+- nono = nineth
+- décimo = tenth
+- undécimo = eleventh
+- duodécimo = twelfth
+
+Be careful with halves--this works when used as an adjective (meia hora = half an hour). When 'half' is the noun, one uses metade (a metade do bolo = half of the cake).
+
+Powers of ten also use their own ordinal forms. For example:
+- décimo = tenth
+- vigésimo = twentieth
+- trigésimo = thirtieth
+- quadragésimo = fortieth
+- quinquagésimo = fiftieth
+- sexagésimo = sixtieth
+- septuagésimo = seventieth
+- octogésimo = eightieth
+- nonagésimo = ninetieth
+- centésimo = hundredth
+- milésimo = thousandth
+- milionésimo = millionth
+
+Most other denominators use the cardinal number + 'avos' (which is masculine). For example:
+- um doze avos (1/12)
+- três quinze avos (3/15)
+
+One can also use 'parte' instead of 'avos,' keeping in mind that it is a feminine word. This is even used with the ordinals listed above (while 'avos' is usually not used with the ordinals). For example:
+- uma vigésima-sexta parte (1/26)
+- uma trigésima parte (1/30)
+- uma sexta parte (1/6)
+
+Connect to what is being measured with 'de' (gender matching) in between. For example, um terço do peso.
+
+Phrasing often uses 'dividido por' as an indicator fractions, signaling the nature of fractions as division. For example, 'cinco dividido por oito' for 5/8.
