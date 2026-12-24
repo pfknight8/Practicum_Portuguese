@@ -145,4 +145,4 @@ One can also use 'parte' instead of 'avos,' keeping in mind that it is a feminin
 
 Connect to what is being measured with 'de' (gender matching) in between. For example, um terço do peso.
 
-Phrasing often uses 'dividido por' as an indicator fractions, signaling the nature of fractions as division. For example, 'cinco dividido por oito' for 5/8.
+Phrasing (at least in Brazil) often also uses 'dividido por' here, signaling the nature of fractions as division. For example, 'cinco dividido por oito' for 5/8.
